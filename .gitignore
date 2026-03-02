@@ -1,0 +1,23 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+*.Rproj.user
+
+# Shiny
+*.log
+shinyapps/
+rsconnect/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.env
+
+# Data (uncomment if you want to ignore local data files)
+# data/*
+# !data/.gitkeep
